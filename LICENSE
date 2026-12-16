@@ -23,7 +23,8 @@ SOFTWARE.
 
 This licence covers the code in code/, js/, qa_live/ and reddit/ and the page scripts.
 The text of the page, the paper and blog post in release/, the figures, the
-glyph drawings and the derived files in data/ are released under CC BY 4.0.
+glyph drawings and original contributions to files in data/ are CC BY 4.0.
+The separately licensed layers below keep their own terms.
 The repository holds no OpenStreetMap tile data; the map reads it live.
 
 Third-party material:
@@ -57,3 +58,8 @@ Third-party material:
 Ship tracks and logbook winds
 
 Ricardo García-Herrera (2007), CLIWOC Database 2.1, original IMMA release, PANGAEA, https://doi.org/10.1594/PANGAEA.743343 (CC BY 3.0, https://creativecommons.org/licenses/by/3.0/). The conversions used here may have separate terms.
+
+Source exclusions
+
+OpenStreetMap data remain under the ODbL. The Hull lost-village layer has separate non-commercial ShareAlike terms. The study licence does not cover the converted voyage tracks. Keep these layers and their credits separate.
+See LICENCES.md for the component terms and links.
