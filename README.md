@@ -1,5 +1,7 @@
 # A Tolkien-style map of the whole world (The Inked World)
 
+> **Shipping data.** The historical ship tracks and wind cells on this map have been reproduced from the DANS CLIWOC 2.1 archive (CC0 1.0). The original paper and earlier deposits used the credited conversions. Their terms remain separate. [How to reproduce the map](https://github.com/Tristan-Hotham/ships-before-steam/blob/main/REBUILD.md).
+
 > **Reuse.** OpenStreetMap data remain under the ODbL. The Hull lost-village layer has separate non-commercial ShareAlike terms. The study licence does not cover the converted voyage tracks. Keep these layers and their credits separate. [Source terms](LICENCES.md)
 
 A Tolkien-style map of the whole real world: a zoomable map of the whole world in the style of a hand-inked fantasy map, built only from open data: little ink peaks set on the real high ground, forests of tiny trees, black coasts with thin ripple lines and a soft blue wash, blue rivers and red hand-lettered names. It runs live in the browser on MapLibre GL JS, so it works everywhere from the whole world down to a single fell, with no tiles to host. 194 countries are lettered along curves (17 drawn by hand), and 167 oceans, seas, ranges, deserts, uplands and regions are lettered by hand: 105 around the world and 62 around Britain and Ireland.
@@ -190,4 +192,3 @@ Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
 
-All 2,923 positions on the 90 shipping lanes also occur in the [DANS archive](https://doi.org/10.17026/dans-2bx-dutg). This comparison covers coordinates only. See LICENCES.md for the wind checks and conversion limits.

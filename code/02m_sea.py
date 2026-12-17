@@ -337,13 +337,13 @@ for _, p, c, km in cands:
     pts = LineString(c).simplify(0.15).coords
     lanes.append({'s': p['ship'].title(), 'n': p['nation'], 'y': p['start'][:4], 'c': [[round(x, 2), round(y, 2)] for x, y in pts]})
     if len(lanes) >= 90: break
-dump({'source': 'CLIWOC 2.1 logbook passages via the ships-before-steam study', 'lanes': lanes}, os.path.join(OUT, 'lanes.json'))
+dump({'source': 'DANS CLIWOC 2.1 (10.17026/dans-2bx-dutg, CC0) via Ships Before Steam', 'lanes': lanes}, os.path.join(OUT, 'lanes.json'))
 stats['lanes'] = len(lanes)
 
 # ---------------------------------------------------------------- 5. the prevailing wind (CLIWOC logbooks, 5 degree squares)
 WA = json.load(open(os.path.join(SBS, 'wind_arrows.json')))
 wind = {k: [[r[0], r[1], round(r[2]), round(r[3], 2)] for r in v] for k, v in WA.items()}
-dump({'cols': ['lon_centre', 'lat_centre', 'from_deg', 'steadiness'], 'source': 'CLIWOC 2.1 via ships-before-steam (wind_arrows.json)', **wind}, os.path.join(OUT, 'wind.json'))
+dump({'cols': ['lon_centre', 'lat_centre', 'from_deg', 'steadiness'], 'source': 'DANS CLIWOC 2.1 (10.17026/dans-2bx-dutg, CC0) via Ships Before Steam', **wind}, os.path.join(OUT, 'wind.json'))
 stats['wind_squares'] = {k: len(v) for k, v in wind.items()}
 
 stats['bytes'] = {f: os.path.getsize(os.path.join(OUT, f)) for f in sorted(os.listdir(OUT)) if f != 'stats.json'}

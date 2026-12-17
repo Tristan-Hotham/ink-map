@@ -64,4 +64,4 @@ Source exclusions
 OpenStreetMap data remain under the ODbL. The Hull lost-village layer has separate non-commercial ShareAlike terms. The study licence does not cover the converted voyage tracks. Keep these layers and their credits separate.
 See LICENCES.md for the component terms and links.
 
-All 2,923 positions on the 90 shipping lanes also occur in the DANS archive (https://doi.org/10.17026/dans-2bx-dutg). This comparison covers coordinates only. See LICENCES.md for the wind checks and conversion limits.
+The historical ship tracks and wind cells on this map have been reproduced from the DANS CLIWOC 2.1 archive (CC0 1.0). The original paper and earlier deposits used the credited conversions. Their terms remain separate. https://doi.org/10.17026/dans-2bx-dutg
