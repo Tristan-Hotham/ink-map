@@ -189,3 +189,5 @@ Hotham, T. (2026) The Inked World: a zoomable map of the whole world in the styl
 Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+All 2,923 positions on the 90 shipping lanes also occur in the [DANS archive](https://doi.org/10.17026/dans-2bx-dutg). This comparison covers coordinates only. See LICENCES.md for the wind checks and conversion limits.
